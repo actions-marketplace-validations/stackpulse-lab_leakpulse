@@ -8,6 +8,7 @@ Catch `ghp_…`, `sk-…`, private keys and high-entropy tokens before they leav
 
 [![CI](https://github.com/stackpulse-lab/leakpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/stackpulse-lab/leakpulse/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/leakpulse?logo=pypi&logoColor=white)](https://pypi.org/project/leakpulse/)
+[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-LeakPulse%20Secret%20Scan-6f42c1?logo=github)](https://github.com/marketplace/actions/leakpulse-secret-scan)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Dependencies: none](https://img.shields.io/badge/dependencies-0-brightgreen)](pyproject.toml)
